@@ -23,7 +23,7 @@
 
 ![메뉴: 오른쪽 클릭 또는 길게 누르기](docs/images/menu.ko.png)
 
-도구 모음에는 기호만 있습니다: 📂 열기, 🖨 인쇄, 🗑 삭제, ⟲ / ⟳ 회전, ⤢ 화면에 맞추기, ↔ 폭 맞추기, ▦ 썸네일, 📖 2장씩 보기, 🔤 글자 인식, ⓘ 정보, 그리고 오른쪽 끝의 ⛶ 전체 화면. 버튼 위에 마우스를 올려 두면 설명이 나옵니다. Windows 10과 11에서는 열기, 인쇄, 삭제, 썸네일, 2장씩 보기, 글자 인식이 Windows의 흰색 윤곽선 아이콘으로 표시됩니다. 가장 작은 창(500 × 400)에서도 모든 버튼이 보이며, 창이 좁으면 ⛶ 옆의 사진 번호와 확대 비율을 숨깁니다.
+도구 모음에는 기호만 있습니다: <img src="docs/images/icons/open.svg" width="22" align="absmiddle" alt="열기"> 열기, <img src="docs/images/icons/print.svg" width="22" align="absmiddle" alt="인쇄"> 인쇄, <img src="docs/images/icons/delete.svg" width="22" align="absmiddle" alt="삭제"> 삭제, <img src="docs/images/icons/rotate-left.svg" width="22" align="absmiddle" alt="왼쪽으로 회전"> / <img src="docs/images/icons/rotate-right.svg" width="22" align="absmiddle" alt="오른쪽으로 회전"> 회전, <img src="docs/images/icons/fit.svg" width="22" align="absmiddle" alt="화면에 맞추기"> 화면에 맞추기, <img src="docs/images/icons/fit-width.svg" width="22" align="absmiddle" alt="폭 맞추기"> 폭 맞추기, <img src="docs/images/icons/thumbnails.svg" width="22" align="absmiddle" alt="썸네일"> 썸네일, <img src="docs/images/icons/two-pages.svg" width="22" align="absmiddle" alt="2장씩 보기"> 2장씩 보기, <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="글자 인식"> 글자 인식, <img src="docs/images/icons/about.svg" width="22" align="absmiddle" alt="정보"> 정보, 그리고 오른쪽 끝의 <img src="docs/images/icons/full-screen.svg" width="22" align="absmiddle" alt="전체 화면"> 전체 화면. 버튼 위에 마우스를 올려 두면 설명이 나옵니다. 가장 작은 창(500 × 400)에서도 모든 버튼이 보이며, 창이 좁으면 <img src="docs/images/icons/full-screen.svg" width="22" align="absmiddle" alt="전체 화면"> 옆의 사진 번호와 확대 비율을 숨깁니다.
 
 | 기능 | 터치 | 마우스 / 키보드 |
 |---|---|---|
@@ -33,17 +33,17 @@
 | 마우스 휠로 확대 대신 사진 넘기기 | | 오른쪽 클릭 > 설정 > 마우스 휠 > 이전 / 다음 사진 |
 | 확대한 사진 안에서 이동 | 한 손가락으로 끌기 | 끌기 |
 | 확대 ↔ 화면에 맞추기 | 두 번 누르기 (탭해서 넘기기를 켰으면 가운데 1/3이나 사진 바깥) | 두 번 클릭(위와 같음), 0 (맞추기) |
-| 폭 맞추기 (사진을 창의 폭에 맞춰 위쪽부터 표시. 긴 스캔 문서나 웹툰에 좋습니다). 다음 사진과 창 크기를 바꿀 때도 유지됩니다. 위아래로 끌거나 휠로 스크롤하고(Ctrl+휠은 확대), 옆으로 밀면 다음 사진입니다. ↔를 다시 누르거나 ⤢ 또는 확대/축소를 하면 꺼집니다 | ↔, 위아래로 끌기, 옆으로 밀기 | W, 마우스 휠 |
+| 폭 맞추기 (사진을 창의 폭에 맞춰 위쪽부터 표시. 긴 스캔 문서나 웹툰에 좋습니다). 다음 사진과 창 크기를 바꿀 때도 유지됩니다. 위아래로 끌거나 휠로 스크롤하고(Ctrl+휠은 확대), 옆으로 밀면 다음 사진입니다. <img src="docs/images/icons/fit-width.svg" width="22" align="absmiddle" alt="폭 맞추기">를 다시 누르거나 <img src="docs/images/icons/fit.svg" width="22" align="absmiddle" alt="화면에 맞추기"> 또는 확대/축소를 하면 꺼집니다 | <img src="docs/images/icons/fit-width.svg" width="22" align="absmiddle" alt="폭 맞추기">, 위아래로 끌기, 옆으로 밀기 | W, 마우스 휠 |
 | 작은 사진: 원래 크기로 보기 또는 화면에 맞게 확대 | 메뉴 > 설정 > 작은 사진 | 오른쪽 클릭 > 설정 > 작은 사진 |
-| 오른쪽 / 왼쪽으로 90° 회전 (화면에서만. **설정 > 회전하면 바로 파일에 저장**을 켜면 파일에도 저장) | 도구 모음의 ⟲ / ⟳, 메뉴 > 왼쪽으로 / 오른쪽으로 90° 회전 | R (오른쪽), L 또는 Shift+R (왼쪽) |
+| 오른쪽 / 왼쪽으로 90° 회전 (화면에서만. **설정 > 회전하면 바로 파일에 저장**을 켜면 파일에도 저장) | 도구 모음의 <img src="docs/images/icons/rotate-left.svg" width="22" align="absmiddle" alt="왼쪽으로 회전"> / <img src="docs/images/icons/rotate-right.svg" width="22" align="absmiddle" alt="오른쪽으로 회전">, 메뉴 > 왼쪽으로 / 오른쪽으로 90° 회전 | R (오른쪽), L 또는 Shift+R (왼쪽) |
 | 회전한 상태로 파일에 저장 (JPEG: 무손실, EXIF 방향만 변경. PNG / BMP: 다시 저장) | 메뉴 > 회전한 상태로 저장 | 오른쪽 클릭 > 회전한 상태로 저장 |
-| 전체 화면 | 도구 모음 오른쪽 끝의 ⛶. 전체 화면에서 한 번 누르면(탭해서 넘기기를 켰으면 가운데 1/3이나 사진 바깥) 도구 모음이 보이거나 숨습니다. 끝내기: 오른쪽 위의 ✕(화면을 건드리면 몇 초 동안 보임) 또는 길게 누르기 > 전체 화면 끝내기 | F11 / F, 끝내기는 Esc |
-| 썸네일 줄 | ▦, 손가락으로 줄을 밀어 스크롤 | T |
+| 전체 화면 | 도구 모음 오른쪽 끝의 <img src="docs/images/icons/full-screen.svg" width="22" align="absmiddle" alt="전체 화면">. 전체 화면에서 한 번 누르면(탭해서 넘기기를 켰으면 가운데 1/3이나 사진 바깥) 도구 모음이 보이거나 숨습니다. 끝내기: 오른쪽 위의 ✕(화면을 건드리면 몇 초 동안 보임) 또는 길게 누르기 > 전체 화면 끝내기 | F11 / F, 끝내기는 Esc |
+| 썸네일 줄 | <img src="docs/images/icons/thumbnails.svg" width="22" align="absmiddle" alt="썸네일">, 손가락으로 줄을 밀어 스크롤 | T |
 | 배경: 어두운 회색, 검정, 회색, 흰색, 투명한 이미지 아래의 체크무늬 | 메뉴 > 설정 > 배경색 | 오른쪽 클릭 > 설정 > 배경색 |
 | 첫 / 마지막 사진 | | Home / End |
 | 이름, 수정한 날짜, 촬영 날짜(EXIF), 파일 크기로 정렬 (오름차순 / 내림차순) | 메뉴 > 설정 > 정렬 | 오른쪽 클릭 > 설정 > 정렬 |
 | 마지막 사진에서 첫 사진으로 (반대도) | 메뉴에서 **설정 > 맨 처음/마지막으로 이어서 넘기기**를 켜고 평소처럼 밀기 | 평소처럼 ← → |
-| 펼친 책처럼 2장씩 보기 (스캔한 책. 기본은 꺼짐. 첫 장을 표지로 따로 둘 수 있음. 2장씩 보는 동안에는 회전, 이름 바꾸기, 삭제를 할 수 없음) | 📖 (메뉴 > 설정 > 2장씩 보기에서 마지막에 고른 방식을 켬) | D, 또는 오른쪽 클릭 > 설정 > 2장씩 보기 |
+| 펼친 책처럼 2장씩 보기 (스캔한 책. 기본은 꺼짐. 첫 장을 표지로 따로 둘 수 있음. 2장씩 보는 동안에는 회전, 이름 바꾸기, 삭제를 할 수 없음) | <img src="docs/images/icons/two-pages.svg" width="22" align="absmiddle" alt="2장씩 보기"> (메뉴 > 설정 > 2장씩 보기에서 마지막에 고른 방식을 켬) | D, 또는 오른쪽 클릭 > 설정 > 2장씩 보기 |
 | 사진 위에 파일 이름과 촬영 정보 표시 (날짜, 카메라, 노출, 조리개, ISO, 초점 거리. 기본은 꺼짐) | 메뉴 > 설정 > 사진 위에 파일 이름과 촬영 정보 표시 | 오른쪽 클릭 > 설정 > 같은 메뉴 |
 | 하위 폴더의 사진도 함께 보기 (기본은 꺼짐. 숨김 폴더와 시스템 폴더는 건너뛰고, 오래 걸리면 취소할 수 있음) | 메뉴 > 설정 > 하위 폴더의 사진도 함께 보기 | 오른쪽 클릭 > 설정 > 같은 메뉴 |
 | 새 창 대신 열려 있는 창에서 사진 열기 (기본은 꺼짐) | 메뉴 > 설정 > 열려 있는 창에서 사진 열기 | 오른쪽 클릭 > 설정 > 같은 메뉴 |
@@ -51,13 +51,13 @@
 | 클립보드로 복사 (회전을 포함해 보이는 대로) | 메뉴 > 클립보드로 복사 | Ctrl+C |
 | 탐색기에서 파일 위치 열기 | 메뉴 > 탐색기에서 파일 위치 열기 | Ctrl+E |
 | 바탕 화면 배경으로 설정 (보이는 대로, 모든 형식) | 메뉴 > 바탕 화면 배경으로 설정 | 오른쪽 클릭 > 바탕 화면 배경으로 설정 |
-| 인쇄 (회전을 포함해 보이는 대로, 용지에 맞춤) | 🖨 | Ctrl+P |
-| 삭제 (휴지통으로 보냄. 메뉴에서 **설정 > 삭제 시 확인 묻기**를 끄면 묻지 않음) | 🗑 | Delete, 그다음 Enter |
-| 프로그램 정보 | ⓘ | F1 |
+| 인쇄 (회전을 포함해 보이는 대로, 용지에 맞춤) | <img src="docs/images/icons/print.svg" width="22" align="absmiddle" alt="인쇄"> | Ctrl+P |
+| 삭제 (휴지통으로 보냄. 메뉴에서 **설정 > 삭제 시 확인 묻기**를 끄면 묻지 않음) | <img src="docs/images/icons/delete.svg" width="22" align="absmiddle" alt="삭제"> | Delete, 그다음 Enter |
+| 프로그램 정보 | <img src="docs/images/icons/about.svg" width="22" align="absmiddle" alt="정보"> | F1 |
 | 슬라이드 쇼 (전체 화면, 화면이 꺼지지 않음. 간격, 순서대로 / 랜덤하게, 반복, 밀기 / 페이드 전환은 메뉴에서 선택) | 메뉴 > 슬라이드 쇼 | F5, 중지는 Esc |
 | 파일 정보 / EXIF (카메라, 노출, GPS 등. 보고 있는 사진을 따라감) | 메뉴 > 파일 정보 / EXIF | I |
-| 사진 속 글자 복사 (OCR, [글자 인식](#글자-인식-ocr) 참고) | 🔤 > 글자 인식 (OCR), 또는 메뉴 > 글자 인식 (OCR) | O |
-| 사진 일부의 글자 복사: 상자를 그려 고르기 | 🔤 > 영역을 골라 글자 인식, 또는 메뉴의 같은 항목을 고른 뒤 손가락으로 끌기 | Shift+O를 누른 뒤 마우스로 끌기 (취소: Esc 또는 오른쪽 클릭) |
+| 사진 속 글자 복사 (OCR, [글자 인식](#글자-인식-ocr) 참고) | <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="글자 인식"> > 글자 인식 (OCR), 또는 메뉴 > 글자 인식 (OCR) | O |
+| 사진 일부의 글자 복사: 상자를 그려 고르기 | <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="글자 인식"> > 영역을 골라 글자 인식, 또는 메뉴의 같은 항목을 고른 뒤 손가락으로 끌기 | Shift+O를 누른 뒤 마우스로 끌기 (취소: Esc 또는 오른쪽 클릭) |
 | 인식할 글자의 언어 | 메뉴 > 설정 > 글자 인식 언어 | 오른쪽 클릭 > 설정 > 글자 인식 언어 |
 | 메뉴 (열기, 슬라이드 쇼, 파일 정보, 복사, 글자 인식, 회전, 인쇄, 이름 바꾸기, 삭제, 설정, 정보) | 동그라미가 보일 때까지 누르고 있다가 손가락 떼기 | 오른쪽 클릭 |
 
@@ -69,14 +69,14 @@
 
 사진, 화면 캡처, 스캔한 문서에 있는 글자를 읽어 복사할 수 있습니다. 인쇄된 글자와 화면 글자(문서, 슬라이드, 캡처)용이며 손글씨는 인식하지 못합니다.
 
-- **사진 전체:** 🔤 > **글자 인식 (OCR)** 또는 **O**. 2장씩 보기에서는 두 쪽을 모두 읽습니다.
-- **사진 일부:** 🔤 > **영역을 골라 글자 인식** 또는 **Shift+O**를 누른 뒤 손가락이나 마우스로 글자 위에 상자를 그리세요. 한 번 누르기, Esc, 오른쪽 클릭으로 취소합니다. 작은 글자는 먼저 확대하면 정확하게 고를 수 있습니다.
+- **사진 전체:** <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="글자 인식"> > **글자 인식 (OCR)** 또는 **O**. 2장씩 보기에서는 두 쪽을 모두 읽습니다.
+- **사진 일부:** <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="글자 인식"> > **영역을 골라 글자 인식** 또는 **Shift+O**를 누른 뒤 손가락이나 마우스로 글자 위에 상자를 그리세요. 한 번 누르기, Esc, 오른쪽 클릭으로 취소합니다. 작은 글자는 먼저 확대하면 정확하게 고를 수 있습니다.
 - 글자는 별도의 창에 나타납니다. 읽는 동안에도 뷰어를 계속 쓸 수 있고, 창을 닫으면 읽기를 멈춥니다. 틀린 곳을 고친 뒤 **복사**를 누르면 고른 글자를, 고른 글자가 없으면 전체를 복사합니다.
 - **PDF 페이지:** 글자가 들어 있는 페이지(컴퓨터로 만든 PDF)는 그 글자를 그대로 써서 정확하고 바로 나옵니다. 글자가 없는 스캔 페이지만 인식합니다. 영역을 고르면 상자 안에 들어 있는 글자를 가져옵니다.
 - **언어:** 한국어, 영어, 독일어, 스페인어, 프랑스어, 몽골어, 러시아어, 일본어, 중국어 간체와 번체. **설정 > 글자 인식 언어**에서 고르며 영어는 항상 함께 읽습니다. 기본값인 **자동**은 프로그램 언어를 씁니다.
 - **인식 엔진:** Windows에 있는 언어(Windows 언어와 **Windows 설정 > 시간 및 언어 > 언어 및 지역**에서 추가한 언어)는 Windows 10/11에 내장된 글자 인식으로 읽습니다. 빠르고 화면, 작은 글자, 사진으로 찍은 문서에 강합니다. 다른 언어와 Windows에 없는 몽골어는 함께 들어 있는 [Tesseract](https://github.com/tesseract-ocr/tesseract)로 읽습니다. Tesseract가 영어 외의 언어를 처음 쓸 때는 데이터(1~4 MB, 공식 [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) 저장소, 사용 전 검사)를 `%LOCALAPPDATA%\H Image Viewer\tessdata`에 내려받을지 묻습니다. 그 뒤로는 인터넷 없이 동작합니다.
 - **행과 단:** 나란히 있는 줄(영수증, 표, 휴대폰 화면)은 한 줄로 합치고 멀리 떨어진 부분 사이에는 탭을 넣습니다. 여러 단으로 된 문서는 Windows에서는 한 단씩 차례로 읽습니다. Tesseract에서는 나란한 줄이 합쳐지므로 **영역을 골라 글자 인식**으로 한 단씩 고르세요.
-- 돌린 사진(⟲ / ⟳)은 보이는 대로 읽습니다. 화면 캡처처럼 작은 그림은 확대해서 읽으므로 작은 글자도 더 잘 인식합니다.
+- 돌린 사진(<img src="docs/images/icons/rotate-left.svg" width="22" align="absmiddle" alt="왼쪽으로 회전"> / <img src="docs/images/icons/rotate-right.svg" width="22" align="absmiddle" alt="오른쪽으로 회전">)은 보이는 대로 읽습니다. 화면 캡처처럼 작은 그림은 확대해서 읽으므로 작은 글자도 더 잘 인식합니다.
 
 인식은 PC 안에서 이루어지며 사진과 글자를 어디에도 보내지 않습니다(위의 언어 데이터를 내려받을 때만 인터넷을 씁니다).
 

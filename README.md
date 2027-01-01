@@ -23,7 +23,7 @@ The program speaks Korean, English, German, Spanish, French, Mongolian, Russian,
 
 ![The menu: right click, or touch and hold](docs/images/menu.en.png)
 
-The toolbar shows only symbols: 📂 Open, 🖨 Print, 🗑 Delete, ⟲ / ⟳ Rotate, ⤢ Fit, ↔ Fit to width, ▦ Thumbnails, 📖 Two pages, 🔤 Recognize text, ⓘ About, and ⛶ Full screen at the right end (hold the mouse over a button to see what it does). On Windows 10 and 11, Open, Print, Delete, Thumbnails, Two pages and Recognize text are drawn as the white outline icons of Windows (folder, printer, trash can, four squares, open book, an A in a box). All buttons fit even in the smallest window (500 × 400); when the window is too narrow, the photo number and zoom next to ⛶ are hidden.
+The toolbar shows only symbols: <img src="docs/images/icons/open.svg" width="22" align="absmiddle" alt="Open"> Open, <img src="docs/images/icons/print.svg" width="22" align="absmiddle" alt="Print"> Print, <img src="docs/images/icons/delete.svg" width="22" align="absmiddle" alt="Delete"> Delete, <img src="docs/images/icons/rotate-left.svg" width="22" align="absmiddle" alt="Rotate left"> / <img src="docs/images/icons/rotate-right.svg" width="22" align="absmiddle" alt="Rotate right"> Rotate, <img src="docs/images/icons/fit.svg" width="22" align="absmiddle" alt="Fit"> Fit, <img src="docs/images/icons/fit-width.svg" width="22" align="absmiddle" alt="Fit to width"> Fit to width, <img src="docs/images/icons/thumbnails.svg" width="22" align="absmiddle" alt="Thumbnails"> Thumbnails, <img src="docs/images/icons/two-pages.svg" width="22" align="absmiddle" alt="Two pages"> Two pages, <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="Recognize text"> Recognize text, <img src="docs/images/icons/about.svg" width="22" align="absmiddle" alt="About"> About, and <img src="docs/images/icons/full-screen.svg" width="22" align="absmiddle" alt="Full screen"> Full screen at the right end (hold the mouse over a button to see what it does). All buttons fit even in the smallest window (500 × 400); when the window is too narrow, the photo number and zoom next to <img src="docs/images/icons/full-screen.svg" width="22" align="absmiddle" alt="Full screen"> are hidden.
 
 | Action | Touch | Mouse / keyboard |
 |---|---|---|
@@ -33,17 +33,17 @@ The toolbar shows only symbols: 📂 Open, 🖨 Print, 🗑 Delete, ⟲ / ⟳ Ro
 | Mouse wheel changes the photo instead of zooming | | Right click > Settings > Mouse wheel > Previous / next photo |
 | Move around a zoomed photo | Drag with one finger | Drag |
 | Zoom ↔ fit to window | Double tap (with Tap to turn: in the middle third, or beside the photo) | Double click (likewise), 0 (fit) |
-| Fit to width (the photo fills the window's width, top first; good for tall scans and webtoons). Stays on for the next photos and when the window changes size; drag up/down or use the wheel to scroll (Ctrl+wheel zooms), swipe sideways for the next photo. ↔ again, ⤢ or any zoom turns it off | ↔; drag up/down; swipe sideways | W, mouse wheel |
+| Fit to width (the photo fills the window's width, top first; good for tall scans and webtoons). Stays on for the next photos and when the window changes size; drag up/down or use the wheel to scroll (Ctrl+wheel zooms), swipe sideways for the next photo. <img src="docs/images/icons/fit-width.svg" width="22" align="absmiddle" alt="Fit to width"> again, <img src="docs/images/icons/fit.svg" width="22" align="absmiddle" alt="Fit"> or any zoom turns it off | <img src="docs/images/icons/fit-width.svg" width="22" align="absmiddle" alt="Fit to width">; drag up/down; swipe sideways | W, mouse wheel |
 | Small photos: actual size or enlarged to fit the window | Menu > Settings > Small photos | Right click > Settings > Small photos |
-| Rotate 90° right / left (on screen only; turn on **Settings > Save to the file right away when rotating** to also save it to the file) | ⟲ / ⟳ in the toolbar, Menu > Rotate 90° left / right | R (right), L or Shift+R (left) |
+| Rotate 90° right / left (on screen only; turn on **Settings > Save to the file right away when rotating** to also save it to the file) | <img src="docs/images/icons/rotate-left.svg" width="22" align="absmiddle" alt="Rotate left"> / <img src="docs/images/icons/rotate-right.svg" width="22" align="absmiddle" alt="Rotate right"> in the toolbar, Menu > Rotate 90° left / right | R (right), L or Shift+R (left) |
 | Save the rotation to the file (JPEG: lossless, only the EXIF orientation changes; PNG / BMP: rewritten) | Menu > Save rotation to file | Right click > Save rotation to file |
-| Full screen | ⛶ at the right end of the toolbar; in full screen a single tap (with Tap to turn: in the middle third, or beside the photo) shows/hides the toolbar. To leave: tap the ✕ in the top right corner (it shows for a few seconds whenever you touch the screen), or touch and hold > Leave full screen | F11 / F, Esc to leave |
-| Thumbnail strip | ▦; scroll the strip with your finger | T |
+| Full screen | <img src="docs/images/icons/full-screen.svg" width="22" align="absmiddle" alt="Full screen"> at the right end of the toolbar; in full screen a single tap (with Tap to turn: in the middle third, or beside the photo) shows/hides the toolbar. To leave: tap the ✕ in the top right corner (it shows for a few seconds whenever you touch the screen), or touch and hold > Leave full screen | F11 / F, Esc to leave |
+| Thumbnail strip | <img src="docs/images/icons/thumbnails.svg" width="22" align="absmiddle" alt="Thumbnails">; scroll the strip with your finger | T |
 | Background: dark gray, black, gray, white, or a checkerboard under transparent images | Menu > Settings > Background | Right click > Settings > Background |
 | First / last photo | | Home / End |
 | Sort by name, date modified, date taken (EXIF) or file size, ascending or descending | Menu > Settings > Sort by | Right click > Settings > Sort by |
 | Go from the last photo to the first (and back) | Turn on **Settings > Wrap around** in the menu, then swipe as usual | ← → as usual |
-| Two pages side by side, like an open book (scanned books; off by default; the first page can stay alone as the cover; rotate, rename and delete are off while two pages are shown) | 📖 (turns on the kind chosen last in Menu > Settings > Two pages side by side) | D, or right click > Settings > Two pages side by side |
+| Two pages side by side, like an open book (scanned books; off by default; the first page can stay alone as the cover; rotate, rename and delete are off while two pages are shown) | <img src="docs/images/icons/two-pages.svg" width="22" align="absmiddle" alt="Two pages"> (turns on the kind chosen last in Menu > Settings > Two pages side by side) | D, or right click > Settings > Two pages side by side |
 | Show the file name and shooting info (date, camera, exposure, aperture, ISO, focal length) on the photo (off by default) | Menu > Settings > Show file name and shooting info on the photo | Right click > Settings > Show file name and shooting info on the photo |
 | Include photos in subfolders (off by default; hidden and system folders are skipped, a long search can be cancelled) | Menu > Settings > Include photos in subfolders | Right click > Settings > Include photos in subfolders |
 | Open photos in the window already open instead of a new window (off by default) | Menu > Settings > Open photos in the window already open | Right click > Settings > Open photos in the window already open |
@@ -51,13 +51,13 @@ The toolbar shows only symbols: 📂 Open, 🖨 Print, 🗑 Delete, ⟲ / ⟳ Ro
 | Copy to clipboard (as shown, rotation included) | Menu > Copy to clipboard | Ctrl+C |
 | Show the file in File Explorer | Menu > Show in File Explorer | Ctrl+E |
 | Set as desktop background (as shown, any format) | Menu > Set as desktop background | Right click > Set as desktop background |
-| Print (as shown, rotation included, fitted to the page) | 🖨 | Ctrl+P |
-| Delete (moves the photo to the Recycle Bin; turn off **Settings > Ask before deleting** in the menu to skip the question) | 🗑 | Delete, then Enter |
-| About | ⓘ | F1 |
+| Print (as shown, rotation included, fitted to the page) | <img src="docs/images/icons/print.svg" width="22" align="absmiddle" alt="Print"> | Ctrl+P |
+| Delete (moves the photo to the Recycle Bin; turn off **Settings > Ask before deleting** in the menu to skip the question) | <img src="docs/images/icons/delete.svg" width="22" align="absmiddle" alt="Delete"> | Delete, then Enter |
+| About | <img src="docs/images/icons/about.svg" width="22" align="absmiddle" alt="About"> | F1 |
 | Slideshow (full screen, the screen stays on; interval, in order / random, repeat and slide / fade transition in the menu) | Menu > Slideshow | F5, Esc to stop |
 | File info / EXIF (camera, exposure, GPS, ...; follows the photo you are viewing) | Menu > File info / EXIF | I |
-| Copy the text in the photo (OCR, see [Text recognition](#text-recognition-ocr)) | 🔤 > Recognize text (OCR), or Menu > Recognize text (OCR) | O |
-| Copy the text in one part of the photo: drag a box over it | 🔤 > Recognize text in an area, or Menu > Recognize text in an area; then drag with a finger | Shift+O, then drag with the mouse (Esc or right click: cancel) |
+| Copy the text in the photo (OCR, see [Text recognition](#text-recognition-ocr)) | <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="Recognize text"> > Recognize text (OCR), or Menu > Recognize text (OCR) | O |
+| Copy the text in one part of the photo: drag a box over it | <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="Recognize text"> > Recognize text in an area, or Menu > Recognize text in an area; then drag with a finger | Shift+O, then drag with the mouse (Esc or right click: cancel) |
 | Language of the text to recognize | Menu > Settings > Text recognition language | Right click > Settings > Text recognition language |
 | Menu (Open, Slideshow, File info, Copy, Recognize text, Rotate, Print, Rename, Delete, Settings, About) | Touch and hold until a ring shows, then lift the finger | Right click |
 
@@ -69,14 +69,14 @@ While a photo is zoomed in, swiping moves around inside the photo instead of cha
 
 H Image Viewer can read the text in a photo, a screenshot or a scanned page so you can copy it. It is made for printed and on-screen text (documents, slides, screenshots); handwriting is not recognized.
 
-- **Whole photo:** 🔤 > **Recognize text (OCR)**, or **O**. With two pages side by side, both pages are read.
-- **Part of the photo:** 🔤 > **Recognize text in an area**, or **Shift+O**, then drag a box over the text with a finger or the mouse. A tap, Esc or a right click cancels. Zoom in first to pick small text precisely.
+- **Whole photo:** <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="Recognize text"> > **Recognize text (OCR)**, or **O**. With two pages side by side, both pages are read.
+- **Part of the photo:** <img src="docs/images/icons/ocr.svg" width="22" align="absmiddle" alt="Recognize text"> > **Recognize text in an area**, or **Shift+O**, then drag a box over the text with a finger or the mouse. A tap, Esc or a right click cancels. Zoom in first to pick small text precisely.
 - The text appears in a window, read in the background (the viewer keeps working; closing the window stops the reading). Correct any mistakes there, then press **Copy**: it copies the selected text, or all of it when nothing is selected.
 - **PDF pages:** when a page has text in it (a PDF made on a computer), that text is used as it is: exact and instant, no recognition. Only scanned pages without text are recognized. With an area, the stored characters inside the box are taken.
 - **Languages:** Korean, English, German, Spanish, French, Mongolian, Russian, Japanese, Simplified and Traditional Chinese. **Settings > Text recognition language** picks one; English is always read as well. **Automatic** (the default) uses the program's language.
 - **Engines:** a language that Windows has (the Windows language, and any language added in **Windows Settings > Time & language > Language & region**) is read with the text recognition built into Windows 10/11: fast, and good with screens, small text and photographed pages. Other languages, and Mongolian, which Windows doesn't have, are read with [Tesseract](https://github.com/tesseract-ocr/tesseract), which comes with the program. The first time Tesseract needs a language other than English, H Image Viewer asks to download its data (1-4 MB, from the official [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) repository, checked before use) into `%LOCALAPPDATA%\H Image Viewer\tessdata`; after that it works offline.
 - **Rows and columns:** lines side by side (a receipt, a table, a phone screen) are put on one row, with a tab between far apart parts. A page in text columns is read one column after the other with Windows; with Tesseract, side by side lines are joined, so pick one column at a time with **Recognize text in an area**.
-- Turned photos (⟲ / ⟳) are read as shown. Small pictures such as screenshots are enlarged before reading, which helps with small text.
+- Turned photos (<img src="docs/images/icons/rotate-left.svg" width="22" align="absmiddle" alt="Rotate left"> / <img src="docs/images/icons/rotate-right.svg" width="22" align="absmiddle" alt="Rotate right">) are read as shown. Small pictures such as screenshots are enlarged before reading, which helps with small text.
 
 The recognition runs on the PC; pictures and text are never sent anywhere (only the language data download above uses the internet).
 
